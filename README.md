@@ -1,16 +1,50 @@
-# React + Vite
+# 📚 Projetos Básicos em React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este repositório reúne uma coleção de **projetos simples e didáticos em React**, desenvolvidos com o objetivo de **ensinar e praticar os fundamentos da biblioteca**.
 
-Currently, two official plugins are available:
+Os exemplos aqui apresentados são ideais para quem está iniciando no React e deseja compreender, na prática, conceitos essenciais da construção de interfaces modernas.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🎯 Objetivo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Este projeto tem como finalidade:
 
-## Expanding the ESLint configuration
+- Ensinar **conceitos básicos do React**
+- Servir como material de apoio para **aulas e estudos**
+- Ajudar iniciantes a entenderem a **estrutura de projetos React com Vite**
+- Demonstrar boas práticas iniciais de organização de código
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🧠 Conceitos abordados
+
+Nos projetos deste repositório, são trabalhados temas como:
+
+- Componentização
+- JSX
+- Props
+- Estado (useState)
+- Eventos
+- Estrutura de pastas
+- Estilização de componentes
+- Reutilização de componentes
+
+---
+
+## 🛠️ Tecnologias utilizadas
+
+- React
+- Vite
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+
+---
+
+## ▶️ Como executar o projeto
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/SEU_USUARIO/NOME_DO_REPO.git
